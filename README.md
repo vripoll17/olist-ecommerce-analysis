@@ -20,8 +20,6 @@ The analysis focuses on three main areas:
 
 ## Dashboard
 
-The Power BI report consists of three pages:
-
 ### 1. Business Overview
 
 Provides a high-level overview of Olist's business performance, including:
@@ -30,6 +28,8 @@ Provides a high-level overview of Olist's business performance, including:
 - Monthly order evolution.
 - Top-performing product categories.
 - Customer distribution across Brazilian states.
+
+![Business Overview](images/overview.png)
 
 ### 2. Customer Analysis
 
@@ -41,6 +41,8 @@ Explores customer behavior and purchasing patterns through:
 - Average order value over time.
 - Detailed customer-level information.
 
+![Customer Analysis](images/customer-analysis.png)
+
 ### 3. Product Reporting
 
 Provides a more detailed view of the product catalog and sales data, including:
@@ -50,6 +52,8 @@ Provides a more detailed view of the product catalog and sales data, including:
 - Average freight cost.
 - Product-level details.
 - Category and price filtering.
+
+![Product Reporting](images/reporting.png)
 
 ## Key Skills Demonstrated
 
